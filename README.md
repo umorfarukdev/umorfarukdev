@@ -45,6 +45,8 @@ I build responsive web applications using JavaScript, TypeScript, React, Next.js
 
 - 📍 Location: Panchagarh, Rangpur, Bangladesh
 - 📧 Email: umarfarukridoy00@gmail.com
+- <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/92190a21-20d6-4964-b4da-5e81d16e78c4" />
+
 
 ---
 
